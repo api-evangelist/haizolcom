@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Haizolcom is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Haizol operates an online marketplace that connects customers with verified Chinese factories for custom parts manufacturing. Users can upload designs, receive multiple factory quotations within 24 hours, and manage production from inquiry to delivery. The platform offers services including CNC machining, molding, metal fabrication, casting, forging, stamping, prototyping, and assembly for industries such as aerospace, automotive, electronics, industrial equipment, medical devices, and new energy.
 
-**Areas:** Company
+**Areas:** Custom Manufacturing · Marketplace · CNC Machining · Molding · Metal Fabrication · Casting · Prototyping · Assembly
 
 ## Haizolcom on APIs.io
 
@@ -86,11 +86,12 @@ Authentication, trust centre, and vulnerability disclosure.
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://equityzen.com/company/haizolcom)
+- [Website](https://www.haizol.com)
+- [Blog](https://www.haizol.com/blog)
 
 ## API Evangelist rating
 
-**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-03
+**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -101,14 +102,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 0.0 |
 | Access clarity | 0.0 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 0.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
